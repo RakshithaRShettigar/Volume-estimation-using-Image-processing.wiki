@@ -8,7 +8,7 @@
 
 |**Sr.no**| **TOPICS**| 
 |:--------|:-----------------------------------------------|
-1|[latches]()| 
+1|[latches](|[jk][sr])| 
 2|[counters]()|
 3|[Boolean algebra, application of Boolean algebra in minimization of Boolean expressions]()|
 4|[Boolean minimization using K-map and Quine McCluskey method. Introduction to Verilog]()|
